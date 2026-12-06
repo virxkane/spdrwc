@@ -408,7 +408,7 @@ int SpdRwWorker::cmdWrite(const QStringList& args) {
                 out << "Done without error" << Qt::endl;
             }
         } else {
-            err << "SPD EEPROM size != SPD data in file" << sz_code << Qt::endl;
+            err << "SPD EEPROM size != SPD data in file" << Qt::endl;
             have_errors = true;
         }
     } else {
